@@ -1,0 +1,128 @@
+.row .col-md-6, .row .col-lg-4 {
+    transition: width 0.3s ease;
+}
+
+main {
+    min-height: 100vh;
+    background-image: url(../imgs/background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+
+nav {
+  background-color: #1E202B;
+
+}
+
+
+
+.search-bar {
+  position: relative;
+  
+
+}
+
+.search-bar input {
+  height: 55px;
+  background-color: #1e202b;
+  color: white;
+  padding-right: 120px; 
+}
+
+.search-bar button {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%); 
+  height: 38px;
+  padding: 0 20px;
+  border: none;
+  background-color: #009ad8;
+  color: white;
+}
+
+
+.card {
+    padding: 10px 20px;
+    background: #262936;
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    height: 100% !important;
+ 
+}
+
+
+
+
+.subscribe-form {
+  position: relative;
+}
+
+.subscribe-form .form-control {
+  padding-right: 150px;
+  height: 50px;
+  background-color: #262936;
+
+}
+
+.subscribe-form .form-control::placeholder {
+  color: #aaa;  
+  opacity: 1;    
+  font-weight: normal; 
+}
+
+
+.subscribe-form button {
+  top: 50%;
+  transform: translateY(-50%);
+  height: 38px;
+  padding: 0 20px;
+  background-color: #009AD8;
+  color: white;
+}
+
+
+
+.site-footer {
+  background: #262936;
+  padding: 50px 0;
+}
+.site-footer .subscribe-form {
+  position: relative;
+  margin-bottom: 30px;
+}
+.site-footer .subscribe-form input[type="text"] {
+  padding: 20px 100px 20px 20px;
+ 
+  width: 100%;
+  color: white;
+}
+.site-footer .subscribe-form input[type="submit"] {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  bottom: 5px;
+}
+.site-footer .social-links a {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  border-radius: 50%;
+  background: #1e202b;
+  color: #009ad8;
+  text-align: center;
+  line-height: 2;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+  font-size: 20px;
+  font-size: 1.4285714286em;
+}
+.site-footer .social-links a:hover {
+  background: #009ad8;
+  color: white;
+}
